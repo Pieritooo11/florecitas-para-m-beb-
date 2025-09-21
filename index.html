@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Girasoles de Ensueño</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="not-loaded">
+<div class="night">
+  <div class="shooting-star"></div>
+</div>
+
+<div class="flowers">
+  <!-- 🌻 Flor 1 -->
+  <div class="flower flower--1">
+    <div class="flower__leafs flower__leafs--1">
+      <div class="flower__leaf"></div>
+      <div class="flower__leaf"></div>
+      <div class="flower__leaf"></div>
+      <div class="flower__leaf"></div>
+      <div class="flower__leaf"></div>
+      <div class="flower__leaf"></div>
+      <div class="flower__leaf"></div>
+      <div class="flower__leaf"></div>
+      <div class="flower__center"></div>
+
+      <div class="flower__light flower__light--1"></div>
+      <div class="flower__light flower__light--2"></div>
+      <div class="flower__light flower__light--3"></div>
+      <div class="flower__light flower__light--4"></div>
+      <div class="flower__light flower__light--5"></div>
+      <div class="flower__light flower__light--6"></div>
+      <div class="flower__light flower__light--7"></div>
+      <div class="flower__light flower__light--8"></div>
+    </div>
+    <div class="flower__line">
+      <div class="flower__line__leaf flower__line__leaf--1"></div>
+      <div class="flower__line__leaf flower__line__leaf--2"></div>
+      <div class="flower__line__leaf flower__line__leaf--3"></div>
+      <div class="flower__line__leaf flower__line__leaf--4"></div>
+    </div>
+  </div>
+
+  <!-- 🌻 Flor 2 -->
+  <div class="flower flower--2">
+    <div class="flower__leafs flower__leafs--2">
+      <div class="flower__leaf"></div>
+      <div class="flower__leaf"></div>
+      <div class="flower__leaf"></div>
+      <div class="flower__leaf"></div>
+      <div class="flower__leaf"></div>
+      <div class="flower__leaf"></div>
+      <div class="flower__leaf"></div>
+      <div class="flower__leaf"></div>
+      <div class="flower__center"></div>
+
+      <div class="flower__light flower__light--1"></div>
+      <div class="flower__light flower__light--2"></div>
+      <div class="flower__light flower__light--3"></div>
+      <div class="flower__light flower__light--4"></div>
+      <div class="flower__light flower__light--5"></div>
+      <div class="flower__light flower__light--6"></div>
+      <div class="flower__light flower__light--7"></div>
+      <div class="flower__light flower__light--8"></div>
+    </div>
+    <div class="flower__line">
+      <div class="flower__line__leaf flower__line__leaf--1"></div>
+      <div class="flower__line__leaf flower__line__leaf--2"></div>
+      <div class="flower__line__leaf flower__line__leaf--3"></div>
+      <div class="flower__line__leaf flower__line__leaf--4"></div>
+    </div>
+  </div>
+
+  <!-- 🌻 Flor 3 -->
+  <div class="flower flower--3">
+    <div class="flower__leafs flower__leafs--3">
+      <div class="flower__leaf"></div>
+      <div class="flower__leaf"></div>
+      <div class="flower__leaf"></div>
+      <div class="flower__leaf"></div>
+      <div class="flower__leaf"></div>
+      <div class="flower__leaf"></div>
+      <div class="flower__leaf"></div>
+      <div class="flower__leaf"></div>
+      <div class="flower__center"></div>
+
+      <div class="flower__light flower__light--1"></div>
+      <div class="flower__light flower__light--2"></div>
+      <div class="flower__light flower__light--3"></div>
+      <div class="flower__light flower__light--4"></div>
+      <div class="flower__light flower__light--5"></div>
+      <div class="flower__light flower__light--6"></div>
+      <div class="flower__light flower__light--7"></div>
+      <div class="flower__light flower__light--8"></div>
+    </div>
+    <div class="flower__line">
+      <div class="flower__line__leaf flower__line__leaf--1"></div>
+      <div class="flower__line__leaf flower__line__leaf--2"></div>
+      <div class="flower__line__leaf flower__line__leaf--3"></div>
+      <div class="flower__line__leaf flower__line__leaf--4"></div>
+    </div>
+  </div>
+</div>
+
+<!-- 📜 Mensaje -->
+<div class="poem-card">
+  <p id="poem-text"></p>
+</div>
+
+<!-- 🎵 Audio oculto -->
+<audio id="background-music">
+  <source src="cancion.mp3" type="audio/mpeg">
+  Tu navegador no soporta el elemento de audio.
+</audio>
+
+<script src="script.js"></script>
+
+<!-- 👉 Script para reproducir al tocar -->
+<script>
+  document.addEventListener("click", function startMusic() {
+    const audio = document.getElementById("background-music");
+    audio.loop = true; // 🔁 se repetirá siempre
+    audio.play().then(() => {
+      console.log("Música reproduciéndose");
+      document.removeEventListener("click", startMusic); // Solo al primer tap
+    }).catch(error => {
+      console.error("Error al reproducir música:", error);
+    });
+  });
+</script>
+</body>
+</html>
